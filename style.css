@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Exile&display=swap');
+
+:root
+{
+    --cor-principal: #13e20c;
+    --cor-secundaria: #150463;
+    --cor-destaque: #0bcde3;
+}
+
+body
+{
+font-family: "Exile", system-ui;
+}
+
+h1, h2, h5 
+{
+    color: var(--cor-principal);
+    font-weight: 700;
+}
+
+footer a 
+{
+    color: var(--cor-destaque)
+}
+footer a:hover
+{
+    color: var(--cor-secundaria)
+}
